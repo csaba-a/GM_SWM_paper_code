@@ -228,8 +228,7 @@ To contribute to this project:
 If you use this analysis pipeline in your research, please cite:
 
 ```
-Kozma, C. (2024). MRI Abnormalities Analysis Pipeline. 
-Rank order MCP approach with z-score analysis for temporal lobe epilepsy.
+Kozma C, Horsley J, Hall G, Simpson C, de Tisi J, Miserocchi A, McEvoy AW, Vos SB, Winston GP, Wang Y, Duncan JS, Taylor PN. Combined impact of gray and superficial white matter abnormalities: Implications for epilepsy surgery. Epilepsia. 2025 Jun 10. doi: 10.1111/epi.18494. Epub ahead of print. PMID: 40492982.
 ```
 
 ## License
@@ -240,8 +239,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions or issues, please contact:
 - Author: Csaba Kozma
-- Email: [your-email@institution.edu]
+- Email: [c.a.kozma2@newcastle.ac.uk]
 
-## Acknowledgments
-
-This analysis pipeline was developed for research on temporal lobe epilepsy MRI abnormalities. Special thanks to the research team and participants. 
